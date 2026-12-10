@@ -114,7 +114,7 @@ form.addEventListener('change', () => {
   for (const [id,
     enabled] of [
     ['role',
-      selected === 'Join Ori Selayang’s Team'],
+      selected === 'Join Ori selatan’s Team'],
     ['other',
       selected === 'Others']
   ]) {
@@ -157,7 +157,7 @@ form.addEventListener('submit', e => {
     dl.append(dt,
     dd)
   });
-  document.getElementById('send-email').href = 'mailto:oriselayang@gmail.com?subject=' + encodeURIComponent('Website inquiry: ' + data.get('inquiry')) + '&body=' + encodeURIComponent(details.map(([k,
+  document.getElementById('send-email').href = 'mailto:oriselatan@gmail.com?subject=' + encodeURIComponent('Website inquiry: ' + data.get('inquiry')) + '&body=' + encodeURIComponent(details.map(([k,
     v]) => k + ': ' + v).join('\n\n'));
   form.hidden = true;
   receipt.hidden = false;
@@ -192,7 +192,7 @@ function route() {
     }
     else a.removeAttribute('aria-current')
   });
-  document.title = (page === 'home' ? '': page === 'menu' ? 'Our Menu | ': 'Contact Us | ') + 'Ayam Gepuk Ori Selayang';
+  document.title = (page === 'home' ? '': page === 'menu' ? 'Our Menu | ': 'Contact Us | ') + 'Ayam Gepuk Ori selatan';
   requestAnimationFrame(() => {
     if (['home',
       'menu',
